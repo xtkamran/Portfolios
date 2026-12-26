@@ -1149,3 +1149,690 @@ h1, h2, h3, h4 {
 
 }
 
+
+/* ==========================================
+   WORK EXPERIENCE SECTION
+   ========================================== */
+
+.experience-section {
+    padding: 100px 0;
+    background-color: var(--bg-main);
+    border-top: 1px solid var(--border-color);
+    scroll-margin-top: 80px;
+}
+
+/* Experience Timeline */
+
+.experience-timeline {
+    max-width: 900px;
+    margin: 0 auto;
+    padding-left: 30px;
+    border-left: 2px solid var(--primary);
+}
+
+/* Experience Card */
+
+.experience-card {
+    position: relative;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 35px;
+    box-shadow: var(--card-shadow);
+    transition: var(--transition);
+}
+
+/* Timeline Circle */
+
+.experience-card::before {
+    content: "";
+    position: absolute;
+    left: -39px;
+    top: 40px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: var(--primary);
+    border: 2px solid var(--bg-main);
+    box-shadow: 0 0 15px rgba(14, 165, 233, 0.5);
+}
+
+/* Hover Effect */
+
+.experience-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary);
+    box-shadow: var(--glow-shadow);
+}
+
+/* Company Header */
+
+.experience-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding-bottom: 25px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* Company Icon */
+
+.company-icon {
+    width: 65px;
+    height: 65px;
+    background-color: rgba(14, 165, 233, 0.1);
+    color: var(--primary);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.company-icon svg {
+    width: 32px;
+    height: 32px;
+}
+
+/* Company Details */
+
+.company-info {
+    min-width: 0;
+}
+
+.company-info h3 {
+    font-size: 1.6rem;
+    color: var(--text-primary);
+    margin-bottom: 5px;
+}
+
+.company-info h4 {
+    font-size: 1.1rem;
+    color: var(--primary);
+    margin-bottom: 6px;
+}
+
+.company-location {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+}
+
+/* Duration */
+
+.experience-duration {
+    display: inline-block;
+    color: var(--accent);
+    background-color: rgba(16, 185, 129, 0.1);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* Responsibilities */
+
+.experience-body h4 {
+    font-size: 1.1rem;
+    color: var(--text-primary);
+    margin-bottom: 15px;
+}
+
+.experience-list {
+    padding-left: 20px;
+    margin-bottom: 30px;
+}
+
+.experience-list li {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.experience-list li::marker {
+    color: var(--primary);
+}
+
+/* Technology Tags */
+
+.experience-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.experience-tags .tag {
+    transition: var(--transition);
+}
+
+.experience-tags .tag:hover {
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
+/* ==========================================
+   TABLET RESPONSIVENESS
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    .experience-section {
+        padding: 60px 0;
+    }
+
+    .experience-card {
+        padding: 24px;
+    }
+
+    .experience-timeline {
+        padding-left: 22px;
+    }
+
+    .experience-card::before {
+        left: -31px;
+    }
+
+    .company-info h3 {
+        font-size: 1.35rem;
+    }
+
+    .company-icon {
+        width: 50px;
+        height: 50px;
+    }
+
+}
+
+/* ==========================================
+   MOBILE RESPONSIVENESS
+   ========================================== */
+
+@media (max-width: 480px) {
+
+    .experience-timeline {
+        padding-left: 16px;
+    }
+
+    .experience-card {
+        padding: 18px;
+    }
+
+    .experience-card::before {
+        left: -25px;
+    }
+
+    .experience-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .company-info h3 {
+        font-size: 1.25rem;
+    }
+
+    .company-info h4 {
+        font-size: 1rem;
+    }
+
+    .experience-list li {
+        font-size: 0.9rem;
+    }
+
+    .experience-tags {
+        gap: 8px;
+    }
+
+    .experience-tags .tag {
+        font-size: 0.75rem;
+        padding: 5px 12px;
+    }
+
+}
+
+
+/* ==========================================
+   EDUCATION SECTION
+   ========================================== */
+
+.education-section {
+    padding: 100px 0;
+    background-color: var(--bg-main);
+    border-top: 1px solid var(--border-color);
+    scroll-margin-top: 80px;
+}
+
+/* Education Timeline */
+
+.education-timeline {
+    max-width: 900px;
+    margin: 0 auto;
+    padding-left: 30px;
+    border-left: 2px solid var(--primary);
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* Education Card */
+
+.education-card {
+    position: relative;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 35px;
+    box-shadow: var(--card-shadow);
+    transition: var(--transition);
+}
+
+/* Timeline Circle */
+
+.education-card::before {
+    content: "";
+    position: absolute;
+    left: -39px;
+    top: 40px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: var(--primary);
+    border: 2px solid var(--bg-main);
+    box-shadow: 0 0 15px rgba(14, 165, 233, 0.5);
+}
+
+/* Hover Effect */
+
+.education-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary);
+    box-shadow: var(--glow-shadow);
+}
+
+/* Education Header */
+
+.education-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+/* Education Icon */
+
+.education-icon {
+    width: 65px;
+    height: 65px;
+    background-color: rgba(14, 165, 233, 0.1);
+    color: var(--primary);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.education-icon svg {
+    width: 32px;
+    height: 32px;
+}
+
+/* Education Information */
+
+.education-info {
+    min-width: 0;
+}
+
+.education-info h3 {
+    font-size: 1.5rem;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.education-info h4 {
+    font-size: 1.05rem;
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.institute-name {
+    color: var(--text-primary);
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+.education-location {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+}
+
+/* Duration and Marks */
+
+.education-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.education-duration {
+    display: inline-block;
+    background-color: rgba(14, 165, 233, 0.1);
+    color: var(--primary);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.education-score {
+    display: inline-block;
+    background-color: rgba(16, 185, 129, 0.1);
+    color: var(--accent);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* Core Subjects */
+
+.education-body {
+    border-top: 1px solid var(--border-color);
+    margin-top: 25px;
+    padding-top: 25px;
+}
+
+.education-body h4 {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    color: var(--text-primary);
+}
+
+.education-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.education-tags .tag {
+    transition: var(--transition);
+}
+
+.education-tags .tag:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+/* ==========================================
+   TABLET RESPONSIVENESS
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    .education-section {
+        padding: 60px 0;
+    }
+
+    .education-timeline {
+        padding-left: 22px;
+    }
+
+    .education-card {
+        padding: 24px;
+    }
+
+    .education-card::before {
+        left: -31px;
+    }
+
+    .education-icon {
+        width: 50px;
+        height: 50px;
+    }
+
+    .education-info h3 {
+        font-size: 1.3rem;
+    }
+
+}
+
+/* ==========================================
+   MOBILE RESPONSIVENESS
+   ========================================== */
+
+@media (max-width: 480px) {
+
+    .education-timeline {
+        padding-left: 16px;
+        gap: 20px;
+    }
+
+    .education-card {
+        padding: 18px;
+    }
+
+    .education-card::before {
+        left: -25px;
+    }
+
+    .education-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .education-info h3 {
+        font-size: 1.2rem;
+    }
+
+    .education-info h4 {
+        font-size: 0.95rem;
+    }
+
+    .education-duration,
+    .education-score {
+        font-size: 0.75rem;
+    }
+
+    .education-tags {
+        gap: 8px;
+    }
+
+    .education-tags .tag {
+        font-size: 0.75rem;
+        padding: 5px 12px;
+    }
+
+}
+
+
+/* ==========================================
+   RESUME DOWNLOAD SECTION
+   ========================================== */
+
+.resume-section {
+    padding: 100px 0;
+    background-color: var(--bg-main);
+    border-top: 1px solid var(--border-color);
+    scroll-margin-top: 80px;
+}
+
+/* Resume Card */
+
+.resume-card {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 45px;
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    box-shadow: var(--card-shadow);
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    transition: var(--transition);
+}
+
+/* Hover Effect */
+
+.resume-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary);
+    box-shadow: var(--glow-shadow);
+}
+
+/* Resume Icon */
+
+.resume-icon {
+    width: 90px;
+    height: 90px;
+    background-color: rgba(14, 165, 233, 0.1);
+    color: var(--primary);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.resume-icon svg {
+    width: 45px;
+    height: 45px;
+}
+
+/* Resume Content */
+
+.resume-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.resume-content h3 {
+    font-size: 1.8rem;
+    color: var(--text-primary);
+    margin-bottom: 5px;
+}
+
+.resume-content h4 {
+    font-size: 1.1rem;
+    color: var(--primary);
+    margin-bottom: 15px;
+}
+
+.resume-content p {
+    font-size: 1rem;
+    color: var(--text-secondary);
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* Technology Tags */
+
+.resume-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+/* Resume Buttons */
+
+.resume-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.resume-actions .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.resume-actions svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* File Format */
+
+.resume-content .resume-format {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-top: 15px;
+    margin-bottom: 0;
+}
+
+/* ==========================================
+   TABLET RESPONSIVENESS
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    .resume-section {
+        padding: 60px 0;
+    }
+
+    .resume-card {
+        padding: 28px;
+        gap: 20px;
+    }
+
+    .resume-icon {
+        width: 65px;
+        height: 65px;
+    }
+
+    .resume-icon svg {
+        width: 32px;
+        height: 32px;
+    }
+
+    .resume-content h3 {
+        font-size: 1.5rem;
+    }
+
+}
+
+/* ==========================================
+   MOBILE RESPONSIVENESS
+   ========================================== */
+
+@media (max-width: 480px) {
+
+    .resume-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 22px;
+    }
+
+    .resume-content h3 {
+        font-size: 1.4rem;
+    }
+
+    .resume-content h4 {
+        font-size: 1rem;
+    }
+
+    .resume-content p {
+        font-size: 0.9rem;
+    }
+
+    .resume-tags {
+        justify-content: center;
+    }
+
+    .resume-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .resume-actions .btn {
+        width: 100%;
+    }
+
+}
+
